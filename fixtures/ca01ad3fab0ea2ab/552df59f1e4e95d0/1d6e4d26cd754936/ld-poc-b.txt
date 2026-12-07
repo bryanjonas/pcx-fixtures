@@ -1,0 +1,3 @@
+LD_MINTLIFY_PROXY_POC_B token=ldpoc-b8d2e5a174cf4903
+host_marker=attacker-controlled-fixture-b
+distinct file proves the proxy fetched the exact attacker-chosen path
