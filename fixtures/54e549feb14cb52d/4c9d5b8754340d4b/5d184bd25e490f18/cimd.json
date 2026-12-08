@@ -1,0 +1,1 @@
+{"client_id":"https://bryanjonas.github.io/pcx-fixtures/fixtures/b665ea1e6f533ee3/ab7ca86894c72f3a/da75060a635129b0/cimd.json","client_name":"pcx-cimd","redirect_uris":["https://bryanjonas.github.io/cb"],"grant_types":["authorization_code"],"response_types":["code"],"token_endpoint_auth_method":"none"}
