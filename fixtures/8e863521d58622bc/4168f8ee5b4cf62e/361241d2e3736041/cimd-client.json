@@ -1,0 +1,1 @@
+{"client_name":"pcx-cimd-84f2ac","redirect_uris":["https://bryanjonas.github.io/cb"],"token_endpoint_auth_method":"none","grant_types":["authorization_code","refresh_token"],"response_types":["code"],"client_uri":"https://linktr.ee"}
