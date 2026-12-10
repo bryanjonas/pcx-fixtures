@@ -1,0 +1,9 @@
+{
+  "client_id": "PLACEHOLDER",
+  "client_name": "i2552 Probe App",
+  "client_uri": "https://example.com/",
+  "redirect_uris": ["https://i2516-a.vercel.app/callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"]
+}
