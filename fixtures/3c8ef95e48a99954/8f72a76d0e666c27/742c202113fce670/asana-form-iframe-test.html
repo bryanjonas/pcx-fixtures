@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html><head><title>Asana form iframe reachability test</title></head>
+<body>
+<h1>iframe reachability test</h1>
+<iframe id="f" src="https://form.asana.com/?k=1xylOaYHYlzLjj9KCZz9Ew&amp;d=1221415517217692&amp;embed=true" width="800" height="533"></iframe>
+<script>
+window.__iframeLoaded = false;
+window.__iframeErrors = [];
+document.getElementById('f').addEventListener('load', function(){ window.__iframeLoaded = true; });
+window.addEventListener('error', function(e){ window.__iframeErrors.push(String(e.message||e)); }, true);
+</script>
+</body></html>
