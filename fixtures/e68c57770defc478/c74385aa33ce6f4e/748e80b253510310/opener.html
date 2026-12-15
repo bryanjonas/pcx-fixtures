@@ -1,0 +1,8 @@
+<!doctype html><html><body>
+<script>
+window.__msgs = [];
+window.addEventListener('message', function(e){ window.__msgs.push({origin:e.origin, data: (typeof e.data==='string'? e.data : JSON.stringify(e.data)).slice(0,500)}); });
+window.__open = function(u){ return !!window.open(u, 'p'); };
+</script>
+attacker fixture
+</body></html>
