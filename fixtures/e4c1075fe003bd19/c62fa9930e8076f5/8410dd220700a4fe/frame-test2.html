@@ -1,0 +1,13 @@
+<!doctype html><html><head><title>framing test 2</title></head><body>
+<h1>iframe framing test</h1>
+<iframe id="f" src="https://negocios.bancoplata.mx/login" width="1200" height="800"></iframe>
+<div id="status">pending</div>
+<script>
+var t0=Date.now();
+document.getElementById('f').addEventListener('load', function(){
+  document.getElementById('status').textContent='FRAME-LOADED after '+(Date.now()-t0)+'ms';
+  document.title='FRAME-LOADED';
+});
+setTimeout(function(){ if(document.title!=='FRAME-LOADED'){document.getElementById('status').textContent='NOT-LOADED';} }, 15000);
+</script>
+</body></html>
